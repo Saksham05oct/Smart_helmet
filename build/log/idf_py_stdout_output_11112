@@ -1,0 +1,132 @@
+Command: C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe C:\esp\v6.0\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Saksham Gupta\Desktop\final_esd_1\build\smart_helmet.elf C:\Users\Saksham Gupta\Desktop\final_esd_1\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe' 'C:\esp\v6.0\esp-idf\tools\idf.py' '-p' 'COM3'
+Mj!�5
+[0;32mI (35) boot.esp32: SP�ets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.0 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May  1 2026 19:04:21[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=21f10h (139024) map[0m
+[0;32mI (136) esp_image: segment 1: paddr=00031f38 vaddr=3ffb0000 size=04548h ( 17736) load[0m
+[0;32mI (143) esp_image: segment 2: paddr=00036488 vaddr=40080000 size=09b90h ( 39824) load[0m
+[0;32mI (159) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=97858h (620632) map[0m
+[0;32mI (380) esp_image: segment 4: paddr=000d7880 vaddr=40089b90 size=0c9c8h ( 51656) load[0m
+[0;32mI (402) esp_image: segment 5: paddr=000e4250 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (413) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (413) boot: Disabling RNG early entropy source...[0m
+[0;32mI (424) cpu_start: Multicore app[0m
+[0;32mI (432) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (432) cpu_start: Pro cpu start user code[0m
+[0;32mI (432) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (434) app_init: Application information:[0m
+[0;32mI (438) app_init: Project name:     smart_helmet[0m
+[0;32mI (442) app_init: App version:      1[0m
+[0;32mI (446) app_init: Compile time:     May  1 2026 19:03:49[0m
+[0;32mI (451) app_init: ELF file SHA256:  f9d3e3246...[0m
+[0;32mI (455) app_init: ESP-IDF:          v6.0[0m
+[0;32mI (459) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (463) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (467) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (471) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (477) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (482) heap_init: At 3FFB8A10 len 000275F0 (157 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (492) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 40096558 len 00009AA8 (38 KiB): IRAM[0m
+[0;33mW (504) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (516) spi_flash: detected chip: generic[0m
+[0;32mI (520) spi_flash: flash io: dio[0m
+[0;33mW (523) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (537) main_task: Started on CPU0[0m
+[0;32mI (547) main_task: Calling app_main()[0m
+[0;32mI (547) SMART_HELMET: Starting Smart Helmet System...[0m
+[0;33mW (567) SMART_HELMET: Performing I2C bus recovery on SDA=21, SCL=22...[0m
+[0;32mI (567) SMART_HELMET: I2C bus recovery: SDA is HIGH — bus recovered.[0m
+[0;33mW (577) SMART_HELMET: === I2C WIRE DIAGNOSTIC ===[0m
+[0;33mW (577) SMART_HELMET:   SDA (GPIO21) = HIGH ✓[0m
+[0;33mW (577) SMART_HELMET:   SCL (GPIO22) = HIGH ✓[0m
+[0;32mI (577) SMART_HELMET:   Both lines HIGH — pull-ups working, bus looks OK electrically.[0m
+[0;32mI (587) SMART_HELMET: I2C bus created on SDA=21, SCL=22[0m
+[0;33mW (787) SMART_HELMET: === FULL I2C BUS SCAN (0x01–0x7F) ===[0m
+[1;31mE (797) SMART_HELMET:   NO DEVICES FOUND ON ENTIRE I2C BUS![0m
+[1;31mE (797) SMART_HELMET:   ╔══════════════════════════════════════════════╗[0m
+[1;31mE (807) SMART_HELMET:   ║  HARDWARE WIRING CHECK REQUIRED             ║[0m
+[1;31mE (817) SMART_HELMET:   ╠══════════════════════════════════════════════╣[0m
+[1;31mE (827) SMART_HELMET:   ║  1. VCC → 3.3V (NOT 5V!)                    ║[0m
+[1;31mE (837) SMART_HELMET:   ║  2. GND → GND                               ║[0m
+[1;31mE (847) SMART_HELMET:   ║  3. SDA → GPIO21                            ║[0m
+[1;31mE (857) SMART_HELMET:   ║  4. SCL → GPIO22                            ║[0m
+[1;31mE (857) SMART_HELMET:   ║  5. Add 4.7kΩ pull-ups SDA,SCL → 3.3V      ║[0m
+[1;31mE (867) SMART_HELMET:   ║  6. Try swapping SDA ↔ SCL wires            ║[0m
+[1;31mE (877) SMART_HELMET:   ║  7. Verify MPU LED is on (if board has one) ║[0m
+[1;31mE (877) SMART_HELMET:   ╚══════════════════════════════════════════════╝[0m
+[0;33mW (897) SMART_HELMET: === I2C SCAN COMPLETE ===[0m
+[0;33mW (997) SMART_HELMET: MPU wake attempt 1/5 failed (err: ESP_ERR_INVALID_RESPONSE), retrying...[0m
+[0;33mW (1297) SMART_HELMET: MPU wake attempt 2/5 failed (err: ESP_ERR_INVALID_RESPONSE), retrying...[0m
+[0;33mW (1597) SMART_HELMET: MPU wake attempt 3/5 failed (err: ESP_ERR_INVALID_RESPONSE), retrying...[0m
+[0;33mW (1897) SMART_HELMET: MPU wake attempt 4/5 failed (err: ESP_ERR_INVALID_RESPONSE), retrying...[0m
+[0;33mW (2197) SMART_HELMET: MPU wake attempt 5/5 failed (err: ESP_ERR_INVALID_RESPONSE), retrying...[0m
+[1;31mE (2397) SMART_HELMET: MPU9250 not responding after 5 attempts. Continuing without IMU.[0m
+[0;32mI (2397) SMART_HELMET: GPS not found on I2C (0x42). Will use UART.[0m
+[0;32mI (2397) SMART_HELMET: UART2 init: 9600 baud, ESP32_RX=GPIO16 (←GPS TX), ESP32_TX=GPIO17 (→GPS RX)[0m
+[0;32mI (2407) SMART_HELMET: Probing GPS at 9600 baud (3 sec)...[0m
+[0;33mW (5407) SMART_HELMET: No GPS data received yet. Module may need time for cold start.[0m
+[0;32mI (5407) SMART_HELMET: Push button configured on GPIO27 (pull-up, active LOW)[0m
+[0;32mI (5407) SMART_HELMET: MQ-3 ADC configured on GPIO34 (ADC1_CH6, 12-bit, 12dB atten)[0m
+[0;32mI (5417) SMART_HELMET: MQ-3 warmup: waiting 20 seconds for sensor to stabilize...[0m
+[0;32mI (5417) SMART_HELMET: Buzzer test beep...[0m
+[0;32mI (5637) wifi:wifi driver task: 3ffc1864, prio:23, stack:6656, core=0[0m
+[0;32mI (5647) wifi:wifi firmware version: 44738b4[0m
+[0;32mI (5647) wifi:wifi certification version: v7.0[0m
+[0;32mI (5647) wifi:config NVS flash: enabled[0m
+[0;32mI (5647) wifi:config nano formatting: disabled[0m
+[0;32mI (5647) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5657) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5657) wifi:Init management short buffer num: 32[0m
+[0;32mI (5667) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5667) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5677) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5677) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5677) wifi_init: rx ba win: 6[0m
+[0;32mI (5687) wifi_init: accept mbox: 6[0m
+[0;32mI (5687) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5687) wifi_init: udp mbox: 6[0m
+[0;32mI (5687) wifi_init: tcp mbox: 6[0m
+[0;32mI (5697) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5697) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5697) wifi_init: tcp mss: 1440[0m
+[0;32mI (5707) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5707) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5717) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (5807) wifi:mode : softAP (3c:8a:1f:9c:6f:6d)[0m
+[0;32mI (5807) wifi:Total power save buffer number: 16[0m
+[0;32mI (5807) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5807) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5817) SMART_HELMET: WiFi AP Started: SmartHelmet_AP[0m
+[0;32mI (5817) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (5827) SMART_HELMET: System Initialized Successfully. Entering Super-Loop...[0m
+[0;32mI (5847) SMART_HELMET: [HEARTBEAT] MPU: NOT FOUND | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 0 | NMEA: 0[0m
+[0;32mI (11347) SMART_HELMET: [HEARTBEAT] MPU: NOT FOUND | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 0 | NMEA: 0[0m
+[0;32mI (16847) SMART_HELMET: [HEARTBEAT] MPU: NOT FOUND | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 0 | NMEA: 0[0m
+[0;32mI (22347) SMART_HELMET: [HEARTBEAT] MPU: NOT FOUND | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 0 | NMEA: 0[0m
+[0;32mI (25867) SMART_HELMET: MQ-3 calibrating baseline in clean air...[0m
+[0;32mI (26867) SMART_HELMET: MQ-3 baseline = 604 (threshold = 904)[0m
+[0;32mI (26867) SMART_HELMET: MQ-3 ready! Baseline=604, Detection threshold=904[0m

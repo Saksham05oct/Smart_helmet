@@ -1,0 +1,725 @@
+Command: C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe C:\esp\v6.0\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Saksham Gupta\Desktop\final_esd_1\build\smart_helmet.elf C:\Users\Saksham Gupta\Desktop\final_esd_1\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe' 'C:\esp\v6.0\esp-idf\tools\idf.py' '-p' 'COM3'
+[0;32mI (35) boot.esp32: SPI Mode       : DIOets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.0 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May  1 2026 19:04:21[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=228b0h (141488) map[0m
+[0;32mI (136) esp_image: segment 1: paddr=000328d8 vaddr=3ffb0000 size=04548h ( 17736) load[0m
+[0;32mI (144) esp_image: segment 2: paddr=00036e28 vaddr=40080000 size=091f0h ( 37360) load[0m
+[0;32mI (159) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=97ba4h (621476) map[0m
+[0;32mI (381) esp_image: segment 4: paddr=000d7bcc vaddr=400891f0 size=0d368h ( 54120) load[0m
+[0;32mI (403) esp_image: segment 5: paddr=000e4f3c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (414) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (415) boot: Disabling RNG early entropy source...[0m
+[0;32mI (425) cpu_start: Multicore app[0m
+[0;32mI (433) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (434) cpu_start: Pro cpu start user code[0m
+[0;32mI (434) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (435) app_init: Application information:[0m
+[0;32mI (439) app_init: Project name:     smart_helmet[0m
+[0;32mI (444) app_init: App version:      1[0m
+[0;32mI (447) app_init: Compile time:     May  1 2026 19:03:49[0m
+[0;32mI (452) app_init: ELF file SHA256:  add6e1b75...[0m
+[0;32mI (456) app_init: ESP-IDF:          v6.0[0m
+[0;32mI (460) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (464) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (468) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (472) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (478) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (483) heap_init: At 3FFB8A18 len 000275E8 (157 KiB): DRAM[0m
+[0;32mI (488) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (494) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (499) heap_init: At 40096558 len 00009AA8 (38 KiB): IRAM[0m
+[0;33mW (506) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (517) spi_flash: detected chip: generic[0m
+[0;32mI (521) spi_flash: flash io: dio[0m
+[0;33mW (524) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (538) main_task: Started on CPU0[0m
+[0;32mI (548) main_task: Calling app_main()[0m
+[0;32mI (548) SMART_HELMET: Starting Smart Helmet System...[0m
+[0;33mW (568) SMART_HELMET: Performing I2C bus recovery on SDA=21, SCL=22...[0m
+[0;32mI (568) SMART_HELMET: I2C bus recovery: SDA is HIGH — bus recovered.[0m
+[0;33mW (578) SMART_HELMET: === I2C WIRE DIAGNOSTIC ===[0m
+[0;33mW (578) SMART_HELMET:   SDA (GPIO21) = HIGH ✓[0m
+[0;33mW (578) SMART_HELMET:   SCL (GPIO22) = HIGH ✓[0m
+[0;32mI (578) SMART_HELMET:   Both lines HIGH — pull-ups working, bus looks OK electrically.[0m
+[0;32mI (588) SMART_HELMET: I2C bus created on SDA=21, SCL=22[0m
+[0;33mW (788) SMART_HELMET: === FULL I2C BUS SCAN (0x01–0x7F) ===[0m
+[0;32mI (798) SMART_HELMET:   --> FOUND device at 0x68 (MPU9250 (AD0=LOW))[0m
+[0;33mW (798) SMART_HELMET: === I2C SCAN COMPLETE ===[0m
+[0;32mI (908) SMART_HELMET: MPU WHO_AM_I = 0x70 (attempt 1)[0m
+[0;32mI (908) SMART_HELMET:   → Confirmed: MPU-6500[0m
+[0;32mI (908) SMART_HELMET: MPU initialized successfully at 0x68![0m
+[0;32mI (908) SMART_HELMET: GPS not found on I2C (0x42). Will use UART.[0m
+[0;33mW (918) SMART_HELMET: === GPS AUTO-BAUD DETECTION ===[0m
+[0;32mI (1018) SMART_HELMET:   Trying 38400 baud...[0m
+[0;32mI (3028) SMART_HELMET:     → 738 bytes, 24 NMEA '$' markers[0m
+[0;33mW (3028) SMART_HELMET: === GPS LOCKED: 38400 baud (24 NMEA markers) ===[0m
+[0;32mI (3028) SMART_HELMET: UART2 configured: 38400 baud, RX=GPIO16 (←GPS TX), TX=GPIO17 (→GPS RX)[0m
+[0;32mI (3028) SMART_HELMET: Push button configured on GPIO27 (pull-up, active LOW)[0m
+[0;32mI (3038) SMART_HELMET: IR sensor configured on GPIO26 — Helmet OFF (not detected)[0m
+[0;32mI (3048) SMART_HELMET: MQ-3 ADC configured on GPIO34 (ADC1_CH6, 12-bit, 12dB atten)[0m
+[0;32mI (3058) SMART_HELMET: MQ-3 warmup: waiting 20 seconds for sensor to stabilize...[0m
+[0;32mI (3058) SMART_HELMET: Buzzer test beep...[0m
+[0;32mI (3278) wifi:wifi driver task: 3ffc186c, prio:23, stack:6656, core=0[0m
+[0;32mI (3288) wifi:wifi firmware version: 44738b4[0m
+[0;32mI (3288) wifi:wifi certification version: v7.0[0m
+[0;32mI (3288) wifi:config NVS flash: enabled[0m
+[0;32mI (3288) wifi:config nano formatting: disabled[0m
+[0;32mI (3288) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (3298) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (3298) wifi:Init management short buffer num: 32[0m
+[0;32mI (3308) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (3308) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (3318) wifi:Init static rx buffer num: 10[0m
+[0;32mI (3318) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (3318) wifi_init: rx ba win: 6[0m
+[0;32mI (3328) wifi_init: accept mbox: 6[0m
+[0;32mI (3328) wifi_init: tcpip mbox: 32[0m
+[0;32mI (3328) wifi_init: udp mbox: 6[0m
+[0;32mI (3328) wifi_init: tcp mbox: 6[0m
+[0;32mI (3338) wifi_init: tcp tx win: 5760[0m
+[0;32mI (3338) wifi_init: tcp rx win: 5760[0m
+[0;32mI (3338) wifi_init: tcp mss: 1440[0m
+[0;32mI (3348) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (3348) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (3358) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (3438) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (3468) wifi:mode : softAP (3c:8a:1f:9c:6f:6d)[0m
+[0;32mI (3478) wifi:Total power save buffer number: 16[0m
+[0;32mI (3478) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (3478) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (3478) SMART_HELMET: WiFi AP Started: SmartHelmet_AP[0m
+[0;32mI (3478) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (3498) SMART_HELMET: System Initialized Successfully. Entering Super-Loop...[0m
+[0;33mW (3498) SMART_HELMET: [GPS-UART] *** First data! 256 bytes ***[0m
+[0;32mI (3498) SMART_HELMET: [GPS NMEA #1] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (3508) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (3518) SMART_HELMET: [GPS NMEA #2] $GNVTG,,,,,,,,,N*2E[0m
+[0;32mI (3518) SMART_HELMET: [GPS NMEA #3] $GNGGA,,,,,,0,00,99.99,,,,,,*56[0m
+[0;32mI (3528) SMART_HELMET: [GPS NMEA #4] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,1*33[0m
+[0;32mI (3528) SMART_HELMET: [GPS NMEA #5] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,2*30[0m
+[0;32mI (3538) SMART_HELMET: [GPS NMEA #6] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,3*31[0m
+[0;32mI (3548) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 256 | NMEA: 6[0m
+[0;32mI (3668) SMART_HELMET: [GPS NMEA #7] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,4*36[0m
+[0;32mI (3668) SMART_HELMET: [GPS NMEA #8] $GPGSV,1,1,00,1*64[0m
+[0;32mI (3668) SMART_HELMET: [GPS NMEA #9] $GLGSV,1,1,00,1*78[0m
+[0;32mI (3668) SMART_HELMET: [GPS NMEA #10] $GAGSV,1,1,00,7*73[0m
+[0;32mI (3678) SMART_HELMET: [GPS NMEA #11] $GBGSV,1,1,00,1*76[0m
+[0;32mI (3678) SMART_HELMET: [GPS NMEA #12] $GNGLL,,,,,,V,N*7A[0m
+[0;32mI (4228) SMART_HELMET: [GPS NMEA #13] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (4228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (4228) SMART_HELMET: [GPS NMEA #14] $GNVTG,,,,,,,,,N*2E[0m
+[0;32mI (4228) SMART_HELMET: [GPS NMEA #15] $GNGGA,,,,,,0,00,99.99,,,,,,*56[0m
+[0;32mI (4238) SMART_HELMET: [GPS NMEA #16] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,1*33[0m
+[0;32mI (4248) SMART_HELMET: [GPS NMEA #17] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,2*30[0m
+[0;32mI (4248) SMART_HELMET: [GPS NMEA #18] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,3*31[0m
+[0;32mI (4368) SMART_HELMET: [GPS NMEA #19] $GNGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99,4*36[0m
+[0;32mI (4368) SMART_HELMET: [GPS NMEA #20] $GPGSV,1,1,00,1*64[0m
+[0;33mW (5238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (6228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (7218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (8208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (9088) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 2214 | NMEA: 72[0m
+[0;33mW (9198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (10188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (11178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (12268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (13248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (14228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (14558) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 4428 | NMEA: 144[0m
+[0;33mW (15218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (16208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (17198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (18188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (19268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (20038) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=0, base=0) | GPS: 0.00000, 0.00000 | bytes: 6291 | NMEA: 204[0m
+[0;33mW (20248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (21228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (22218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (23208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (23538) SMART_HELMET: MQ-3 calibrating baseline in clean air...[0m
+[0;32mI (24538) SMART_HELMET: MQ-3 baseline = 504 (threshold = 534)[0m
+[0;32mI (24538) SMART_HELMET: MQ-3 ready! Baseline=504, Detection threshold=534[0m
+[0;33mW (24638) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (25188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (26178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (26508) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=498, base=504) | GPS: 0.00000, 0.00000 | bytes: 8874 | NMEA: 288[0m
+[0;33mW (27268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (28248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (29228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (30218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (31208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (31978) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=500, base=504) | GPS: 0.00000, 0.00000 | bytes: 10719 | NMEA: 348[0m
+[0;33mW (32198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (33188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (34178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (35268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (36248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (37228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (37448) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=488, base=504) | GPS: 0.00000, 0.00000 | bytes: 12933 | NMEA: 420[0m
+[0;33mW (38218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (39208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (40198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (41188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (42178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (42948) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=485, base=504) | GPS: 0.00000, 0.00000 | bytes: 14778 | NMEA: 480[0m
+[0;33mW (43268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (44248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (45228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (46218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (47208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (48198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (48418) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=488, base=504) | GPS: 0.00000, 0.00000 | bytes: 16992 | NMEA: 552[0m
+[0;33mW (49188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (50268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (51248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (52228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (53218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (53878) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=488, base=504) | GPS: 0.00000, 0.00000 | bytes: 18845 | NMEA: 612[0m
+[0;33mW (54208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (55198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (56188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (57178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (58268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (59248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (59358) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=475, base=504) | GPS: 0.00000, 0.00000 | bytes: 21059 | NMEA: 684[0m
+[0;33mW (60228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (61218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (62208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (63198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (64188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (64848) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=465, base=504) | GPS: 0.00000, 0.00000 | bytes: 22904 | NMEA: 744[0m
+[0;33mW (65178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (66268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (67248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (68228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (69218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (70208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (70318) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=471, base=504) | GPS: 0.00000, 0.00000 | bytes: 25118 | NMEA: 816[0m
+[0;33mW (71198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (72188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (73178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (74268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (75248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (75798) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=479, base=504) | GPS: 0.00000, 0.00000 | bytes: 26963 | NMEA: 876[0m
+[0;33mW (76228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (77218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (78208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (79198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (80188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (81178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (81288) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=484, base=504) | GPS: 0.00000, 0.00000 | bytes: 29177 | NMEA: 948[0m
+[0;33mW (82268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (83248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (84228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (85218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (86208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (86758) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=459, base=504) | GPS: 0.00000, 0.00000 | bytes: 31022 | NMEA: 1008[0m
+[0;33mW (87198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (88188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (89178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (90268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (91248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (92228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (92238) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=463, base=504) | GPS: 0.00000, 0.00000 | bytes: 33123 | NMEA: 1074[0m
+[0;33mW (93228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (94218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (95208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (96198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (97188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (97738) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=467, base=504) | GPS: 0.00000, 0.00000 | bytes: 35081 | NMEA: 1140[0m
+[0;33mW (98178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (99268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (100248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (101228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (102218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (102988) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (103208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (103208) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=449, base=504) | GPS: 0.00000, 0.00000 | bytes: 37166 | NMEA: 1206[0m
+[0;33mW (104198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (104528) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (105078) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (105188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (106178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (107268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (107708) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (108248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (108688) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;32mI (108688) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=461, base=504) | GPS: 0.00000, 0.00000 | bytes: 39140 | NMEA: 1272[0m
+[0;33mW (109238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (110228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (110448) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (111218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (112208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (112208) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (113198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (113638) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (114188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (114188) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;32mI (114188) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=466, base=504) | GPS: 0.00000, 0.00000 | bytes: 41105 | NMEA: 1335[0m
+[0;33mW (114858) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (115188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (116178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (117268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (118248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (119228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (119668) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=463, base=504) | GPS: 0.00000, 0.00000 | bytes: 43199 | NMEA: 1404[0m
+[0;33mW (120108) SMART_HELMET: Impact sequence initiated! (accel=1.24g)[0m
+[0;32mI (126108) SMART_HELMET: Post-impact check: mean=0.98g, variance=0.0001[0m
+[1;31mE (126108) SMART_HELMET: ACCIDENT CONFIRMED! Rider is stationary after impact.[0m
+[0;32mI (126108) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (126208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (126308) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (126408) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (126608) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (126708) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (126908) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (127228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (128218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (129208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (130198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (131078) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 1 | Alcohol: NO (raw=475, base=504) | GPS: 0.00000, 0.00000 | bytes: 46871 | NMEA: 1524[0m
+[0;33mW (131188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (132178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (133268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (134248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (135228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (136218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (136548) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 1 | Alcohol: NO (raw=468, base=504) | GPS: 0.00000, 0.00000 | bytes: 49085 | NMEA: 1596[0m
+[0;33mW (137208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (138198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (139188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (140178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (140718) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (140718) wifi:station: 74:13:ea:0e:2c:d9 join, AID=1, bgn, 40U[0m
+[0;32mI (141028) wifi:<ba-add>idx:2 (ifx:1, 74:13:ea:0e:2c:d9), tid:0, ssn:11, winSize:64[0m
+[0;33mW (141178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (141408) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (142058) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 1 | Alcohol: NO (raw=466, base=504) | GPS: 0.00000, 0.00000 | bytes: 50930 | NMEA: 1656[0m
+[0;33mW (142268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (143248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (144228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (145218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (146208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (146648) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (147198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (147528) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 1 | Alcohol: NO (raw=461, base=504) | GPS: 0.00000, 0.00000 | bytes: 53144 | NMEA: 1728[0m
+[0;33mW (148188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (148848) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (149178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (149398) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (150268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (151248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (151908) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (152228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (152998) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 1 | Alcohol: NO (raw=461, base=504) | GPS: 0.00000, 0.00000 | bytes: 54989 | NMEA: 1788[0m
+[0;33mW (153218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (154208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (154978) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (155198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (156188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (156188) SMART_HELMET: Accident auto-reset after 30 seconds. System ready for new detection.[0m
+[0;33mW (156408) SMART_HELMET: RESET BUTTON pressed! Clearing accident state and count.[0m
+[0;33mW (157178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (158268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (158488) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=461, base=504) | GPS: 0.00000, 0.00000 | bytes: 57203 | NMEA: 1860[0m
+[0;33mW (159248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (160228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (161218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (162208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (163198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (163968) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=463, base=504) | GPS: 0.00000, 0.00000 | bytes: 59072 | NMEA: 1920[0m
+[0;33mW (164188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (165178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (165498) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (166258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (166368) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (166918) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (167238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (168228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (169218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (169438) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=471, base=504) | GPS: 0.00000, 0.00000 | bytes: 61370 | NMEA: 1992[0m
+[0;33mW (169658) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (170208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (171198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (172178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (173258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (174238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (174898) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=442, base=504) | GPS: 0.00000, 0.00000 | bytes: 63287 | NMEA: 2052[0m
+[0;33mW (175228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (176218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (177208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (177318) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (178198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (178638) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (179188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (180178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (180388) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=440, base=504) | GPS: 0.00000, 0.00000 | bytes: 65539 | NMEA: 2124[0m
+[0;33mW (181258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (182238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (183228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (184218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (185208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (185868) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=431, base=504) | GPS: 0.00000, 0.00000 | bytes: 67414 | NMEA: 2184[0m
+[0;33mW (186198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (187188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (188178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (189058) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (189268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (190248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (191128) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (191228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (191338) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=436, base=504) | GPS: 0.00000, 0.00000 | bytes: 69652 | NMEA: 2256[0m
+[0;32mI (191668) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (192218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (192218) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (192768) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (193208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (194198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (195188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (196178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (196398) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (196838) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=434, base=504) | GPS: 0.00000, 0.00000 | bytes: 71497 | NMEA: 2316[0m
+[0;33mW (197178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (198268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (198928) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (199248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (200228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (201218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (202208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (202318) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=2984, base=504) | GPS: 0.00000, 0.00000 | bytes: 73711 | NMEA: 2388[0m
+[0;33mW (203088) SMART_HELMET: ⚠ ALCOHOL DETECTED! ADC=3093 (baseline=504, threshold=534, hits=3)[0m
+[0;33mW (203198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (204188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (204298) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (204958) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (205178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (205508) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (206268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (206378) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (206928) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (207248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (207798) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=3134, base=504) | GPS: 0.00000, 0.00000 | bytes: 75556 | NMEA: 2448[0m
+[0;33mW (208228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (209218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (210208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (211198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (212188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (213178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (213288) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=3164, base=504) | GPS: 0.00000, 0.00000 | bytes: 77770 | NMEA: 2520[0m
+[0;33mW (214268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (215248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (216228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (217218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (218208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (218758) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=1426, base=504) | GPS: 0.00000, 0.00000 | bytes: 79615 | NMEA: 2580[0m
+[0;33mW (219198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (220188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (220958) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (221178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (222268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (222488) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (223248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (224228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (224228) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=2027, base=504) | GPS: 0.00000, 0.00000 | bytes: 81716 | NMEA: 2646[0m
+[0;33mW (225228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (226218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (227208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (228198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (229188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (229738) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=1234, base=504) | GPS: 0.00000, 0.00000 | bytes: 83674 | NMEA: 2712[0m
+[0;33mW (230188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (231178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (232268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (233248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (234228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (235218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (235218) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=891, base=504) | GPS: 0.00000, 0.00000 | bytes: 85759 | NMEA: 2778[0m
+[0;33mW (236208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (237198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (238188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (239178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (240268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (240708) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=709, base=504) | GPS: 0.00000, 0.00000 | bytes: 87733 | NMEA: 2844[0m
+[0;33mW (241248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (241908) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (242228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (243218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (244208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (245198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (246188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (246188) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=638, base=504) | GPS: 0.00000, 0.00000 | bytes: 89698 | NMEA: 2907[0m
+[0;33mW (247178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (248268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (249248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (249798) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (250228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (250338) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (251218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (251658) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (251658) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=557, base=504) | GPS: 0.00000, 0.00000 | bytes: 91792 | NMEA: 2976[0m
+[0;33mW (252218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (253208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (254198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (255188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (256178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (257168) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=502, base=504) | GPS: 0.00000, 0.00000 | bytes: 93637 | NMEA: 3036[0m
+[0;33mW (257268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (258248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (259228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (260218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (261208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (262198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (262638) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=466, base=504) | GPS: 0.00000, 0.00000 | bytes: 95851 | NMEA: 3108[0m
+[0;33mW (263188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (264178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (265268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (266248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (267228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (268108) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=447, base=504) | GPS: 0.00000, 0.00000 | bytes: 97714 | NMEA: 3168[0m
+[0;33mW (268218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (269208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (270198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (271188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (272178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (273268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (273598) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=450, base=504) | GPS: 0.00000, 0.00000 | bytes: 99940 | NMEA: 3240[0m
+[0;33mW (274248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (275228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (276218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (277208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (278198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (279078) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=451, base=504) | GPS: 0.00000, 0.00000 | bytes: 101785 | NMEA: 3300[0m
+[0;33mW (279188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (279408) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (280178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (281268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (282248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (283228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (284218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (284548) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=441, base=504) | GPS: 0.00000, 0.00000 | bytes: 103999 | NMEA: 3372[0m
+[0;33mW (285208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (286198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (287198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (288188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (289178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (290058) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=449, base=504) | GPS: 0.00000, 0.00000 | bytes: 105844 | NMEA: 3432[0m
+[0;33mW (290268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (291248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (292228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (292338) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (292888) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (293218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (293878) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (294208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (294428) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (295198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (295528) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=411, base=504) | GPS: 0.00000, 0.00000 | bytes: 108058 | NMEA: 3504[0m
+[0;33mW (295638) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (296188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (297178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (298268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (299248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (300228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (300998) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: YES ⚠ (raw=440, base=504) | GPS: 0.00000, 0.00000 | bytes: 109903 | NMEA: 3564[0m
+[0;33mW (301228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (302218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (303208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (304198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (305188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (305188) SMART_HELMET: Alcohol level returned to normal. ADC=435[0m
+[0;33mW (306178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (306508) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=435, base=504) | GPS: 0.00000, 0.00000 | bytes: 112117 | NMEA: 3636[0m
+[0;33mW (307268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (308248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (309228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (310218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (311208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (311978) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=422, base=504) | GPS: 0.00000, 0.00000 | bytes: 113962 | NMEA: 3696[0m
+[0;33mW (312198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (313188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (314178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (315268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (316248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (317228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (317448) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=425, base=504) | GPS: 0.00000, 0.00000 | bytes: 116176 | NMEA: 3768[0m
+[0;33mW (318218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (319208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (320198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (321188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (322178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (322948) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=431, base=504) | GPS: 0.00000, 0.00000 | bytes: 118021 | NMEA: 3828[0m
+[0;33mW (323268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (324248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (325228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (326218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (327208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (328198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (328418) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=409, base=504) | GPS: 0.00000, 0.00000 | bytes: 120235 | NMEA: 3900[0m
+[0;33mW (329188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (330178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (331268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (332248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (333228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (333888) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=423, base=504) | GPS: 0.00000, 0.00000 | bytes: 122088 | NMEA: 3960[0m
+[0;33mW (334218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (335208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (336198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (337188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (338178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (338398) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (339268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (339378) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=421, base=504) | GPS: 0.00000, 0.00000 | bytes: 124302 | NMEA: 4032[0m
+[0;33mW (339488) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (340248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (341228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (342218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (343208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (344198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (344858) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=420, base=504) | GPS: 0.00000, 0.00000 | bytes: 126147 | NMEA: 4092[0m
+[0;33mW (345188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (346178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (347268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (348248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (349228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (349998) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (350218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (350328) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=455, base=504) | GPS: 0.00000, 0.00000 | bytes: 128361 | NMEA: 4164[0m
+[0;33mW (351208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (352198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (353178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (354268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (355248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (355798) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=414, base=504) | GPS: 0.00000, 0.00000 | bytes: 130214 | NMEA: 4224[0m
+[0;33mW (356228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (356778) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (357218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (358098) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (358208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (358648) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (359198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (360068) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (360178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (360938) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (361258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (361258) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=420, base=504) | GPS: 0.00000, 0.00000 | bytes: 132347 | NMEA: 4290[0m
+[0;32mI (361478) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (362238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (363228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (364218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (365208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (366198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (366738) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=539, base=504) | GPS: 0.00000, 0.00000 | bytes: 134377 | NMEA: 4356[0m
+[0;33mW (367178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (368258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (368588) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (369238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (370228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (371218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (372208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (372208) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=469, base=504) | GPS: 0.00000, 0.00000 | bytes: 136518 | NMEA: 4422[0m
+[0;33mW (373198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (374178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (375268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (376248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (377228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (377668) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=441, base=504) | GPS: 0.00000, 0.00000 | bytes: 138508 | NMEA: 4488[0m
+[0;33mW (378218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (379208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (380208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (381198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (382188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (383178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (383178) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=407, base=504) | GPS: 0.00000, 0.00000 | bytes: 140473 | NMEA: 4551[0m
+[0;33mW (384268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (385248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (386228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (387218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (388218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (388658) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=421, base=504) | GPS: 0.00000, 0.00000 | bytes: 142567 | NMEA: 4620[0m
+[0;33mW (389208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (390198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (391188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (392178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (392178) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (392728) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (393268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (394158) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=409, base=504) | GPS: 0.00000, 0.00000 | bytes: 144412 | NMEA: 4680[0m
+[0;33mW (394258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (395238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (396228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (397218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (398208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (399198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (399638) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=400, base=504) | GPS: 0.00000, 0.00000 | bytes: 146626 | NMEA: 4752[0m
+[0;33mW (400188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (401178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (402268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (403258) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (404238) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (405118) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=414, base=504) | GPS: 0.00000, 0.00000 | bytes: 148471 | NMEA: 4812[0m
+[0;33mW (405228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (406218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (407208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (408198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (409198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (410188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (410628) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=388, base=504) | GPS: 0.00000, 0.00000 | bytes: 150685 | NMEA: 4884[0m
+[0;33mW (411178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (412268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (413248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (414228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (415228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (416108) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=396, base=504) | GPS: 0.00000, 0.00000 | bytes: 152568 | NMEA: 4944[0m
+[0;33mW (416218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (417208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (417758) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (418198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (418308) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (419188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (419628) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (420178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (420178) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;32mI (421168) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (421268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (421598) SMART_HELMET: [HEARTBEAT] Helmet: ON 🪖 | MPU: OK | Accident: 0 | Alcohol: NO (raw=403, base=504) | GPS: 0.00000, 0.00000 | bytes: 154800 | NMEA: 5016[0m
+[0;33mW (421708) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (422248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (422908) SMART_HELMET: 🪖 Helmet ON — rider detected by IR sensor.[0m
+[0;33mW (423228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (423558) SMART_HELMET: ⚠ Helmet OFF — no object detected by IR sensor.[0m
+[0;33mW (424218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (425208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (426198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (427078) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=396, base=504) | GPS: 0.00000, 0.00000 | bytes: 156645 | NMEA: 5076[0m
+[0;33mW (427188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (428178) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (429268) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (430248) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (431228) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (432218) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;32mI (432548) SMART_HELMET: [HEARTBEAT] Helmet: OFF | MPU: OK | Accident: 0 | Alcohol: NO (raw=407, base=504) | GPS: 0.00000, 0.00000 | bytes: 158859 | NMEA: 5148[0m
+[0;33mW (433208) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (434198) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m
+[0;33mW (435188) SMART_HELMET: [GPS RMC] $GNRMC,,V,,,,,,,,,,N,V*37[0m

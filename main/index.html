@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Helmet Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-main: #f0f4f8;
+            --text-muted: #94a3b8;
+            --normal-color: #10b981;
+            --warning-color: #f59e0b;
+            --emergency-color: #ef4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            background: radial-gradient(circle at top right, #1e293b, var(--bg-color));
+        }
+
+        header {
+            margin-top: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .status-badge {
+            margin-top: 10px;
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: 999px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .status-normal { background-color: rgba(16, 185, 129, 0.2); border: 1px solid var(--normal-color); color: var(--normal-color); }
+        .status-warning { background-color: rgba(245, 158, 11, 0.2); border: 1px solid var(--warning-color); color: var(--warning-color); animation: pulse 2s infinite; }
+        .status-emergency { background-color: rgba(239, 68, 68, 0.2); border: 1px solid var(--emergency-color); color: var(--emergency-color); animation: pulseAlert 1s infinite; }
+
+        @keyframes pulseAlert {
+            0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 1000px;
+        }
+
+        .card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .card-icon {
+            font-size: 1.5rem;
+        }
+
+        .card-value {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .card-subtext {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .map-card {
+            grid-column: 1 / -1;
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        
+        .map-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Smart Helmet</h1>
+        <div id="main-status" class="status-badge status-normal">Connecting...</div>
+    </header>
+
+    <div class="dashboard">
+        <!-- Accident Status -->
+        <div class="card" id="card-accident">
+            <div class="card-header">
+                <span class="card-title">Impact Detect</span>
+                <span class="card-icon">⚠️</span>
+            </div>
+            <div class="card-value" id="val-accident">Checking</div>
+            <div class="card-subtext">MPU9250 IMU</div>
+        </div>
+
+        <!-- Alcohol Status -->
+        <div class="card" id="card-alcohol">
+            <div class="card-header">
+                <span class="card-title">Alcohol Detect</span>
+                <span class="card-icon">🍺</span>
+            </div>
+            <div class="card-value" id="val-alcohol">Checking</div>
+            <div class="card-subtext" id="sub-alcohol">MQ-3 Sensor</div>
+        </div>
+
+        <!-- Helmet Status -->
+        <div class="card" id="card-helmet">
+            <div class="card-header">
+                <span class="card-title">Helmet Status</span>
+                <span class="card-icon">🪖</span>
+            </div>
+            <div class="card-value" id="val-helmet">Checking</div>
+            <div class="card-subtext">IR Proximity Sensor</div>
+        </div>
+
+        <!-- GPS Location -->
+        <div class="card map-card">
+            <div class="card-header">
+                <span class="card-title">Live Location</span>
+                <span class="card-icon">📍</span>
+            </div>
+            <div class="card-value" id="val-gps">Acquiring...</div>
+            <div class="card-subtext">NEO-M9N Module</div>
+            <a href="#" target="_blank" class="map-link" id="btn-map" style="display: none;">Open in Google Maps</a>
+        </div>
+    </div>
+
+    <script>
+        function updateUI(data) {
+            // Main Status
+            const mainStatus = document.getElementById('main-status');
+            mainStatus.className = 'status-badge';
+            if (data.overall_state === 0) {
+                mainStatus.classList.add('status-normal');
+                mainStatus.innerText = 'RIDER NORMAL';
+            } else if (data.overall_state === 1) {
+                mainStatus.classList.add('status-warning');
+                mainStatus.innerText = 'WARNING / UNSAFE';
+            } else {
+                mainStatus.classList.add('status-emergency');
+                mainStatus.innerText = 'EMERGENCY DETECTED';
+            }
+
+            // Accident
+            const mapCard = document.getElementById('val-accident');
+            if (data.accident_state === 0) {
+                mapCard.innerText = "NO IMPACT";
+                mapCard.style.color = "var(--normal-color)";
+            } else if (data.accident_state === 1) {
+                mapCard.innerText = "IMPACT (WAITING)";
+                mapCard.style.color = "var(--warning-color)";
+            } else {
+                mapCard.innerText = "ACCIDENT CONFIRMED";
+                mapCard.style.color = "var(--emergency-color)";
+            }
+
+            // Alcohol
+            const valAlcohol = document.getElementById('val-alcohol');
+            const subAlcohol = document.getElementById('sub-alcohol');
+            if (data.alcohol_detected === 0) {
+                valAlcohol.innerText = "SOBER";
+                valAlcohol.style.color = "var(--normal-color)";
+            } else {
+                valAlcohol.innerText = "DETECTED";
+                valAlcohol.style.color = "var(--emergency-color)";
+            }
+            if (data.alcohol_baseline > 0) {
+                subAlcohol.innerText = "MQ-3 (Raw: " + data.alcohol_raw + " / Base: " + data.alcohol_baseline + ")";
+            } else {
+                subAlcohol.innerText = "MQ-3 (Warming up...)";
+            }
+
+            // Helmet
+            const valHelmet = document.getElementById('val-helmet');
+            if (data.helmet_on === 1) {
+                valHelmet.innerText = "WORN";
+                valHelmet.style.color = "var(--normal-color)";
+            } else {
+                valHelmet.innerText = "NOT WORN";
+                valHelmet.style.color = "var(--warning-color)";
+            }
+
+            // GPS
+            const btnMap = document.getElementById('btn-map');
+            if (data.lat !== 0 || data.lon !== 0) {
+                document.getElementById('val-gps').innerText = data.lat.toFixed(6) + ", " + data.lon.toFixed(6);
+                btnMap.style.display = "inline-block";
+                btnMap.href = "https://www.google.com/maps?q=" + data.lat + "," + data.lon;
+            } else {
+                document.getElementById('val-gps').innerText = "No Satellite Fix";
+                btnMap.style.display = "none";
+            }
+        }
+
+        async function fetchStatus() {
+            try {
+                // To fetch from the ESP32 endpoint
+                const response = await fetch('/api/status');
+                if (response.ok) {
+                    const data = await response.json();
+                    updateUI(data);
+                }
+            } catch (err) {
+                console.log("Error fetching status", err);
+            }
+        }
+
+        // Poll every 1 second
+        setInterval(fetchStatus, 1000);
+        
+        // Mock data for initial testing without backend
+        // setTimeout(() => {
+        //   updateUI({ overall_state: 0, helmet_worn: true, alcohol_detected: false, alcohol_raw: 1200, accident_state: 0, lat: 28.6139, lon: 77.2090 });
+        // }, 500);
+    </script>
+</body>
+</html>
